@@ -3,7 +3,7 @@ Description=Run OpenRGB to turn off ENE DRAM RGB LEDs
 After=network.target lm_sensors.service
 
 [Service]
-ExecStart=/usr/bin/openrgb --config /etc/openrgb --noautoconnect --profile /etc/openrgb/ramoff.orp
+ExecStart=/usr/bin/openrgb --config /etc/openrgb --noautoconnect --profile ramoff
 Type=simple
 Restart=no
 RuntimeDirectory=openrgb
