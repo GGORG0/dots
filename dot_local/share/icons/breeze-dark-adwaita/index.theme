@@ -1,0 +1,9 @@
+[Icon Theme]
+Name=Breeze Dark + Adwaita
+Comment=Breeze Dark with Adwaita fallback
+Inherits=breeze-dark,Adwaita,hicolor
+Directories=.
+
+[.]
+Size=48
+Type=Fixed

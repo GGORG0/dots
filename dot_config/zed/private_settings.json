@@ -1,0 +1,227 @@
+{
+  "$schema": "zed://schemas/settings",
+  "auto_install_extensions": {
+    "assembly": true,
+    "astro": true,
+    "awk": true,
+    "cargo-tom": true,
+    "catppuccin": true,
+    "catppuccin-icons": true,
+    "discord-presence": true,
+    "dockerfile": true,
+    "editorconfig": true,
+    "emmet": true,
+    "git-firefly": true,
+    "gotmpl": true,
+    "groovy": true,
+    "html": true,
+    "ini": true,
+    "java": true,
+    "jinja2": true,
+    "just": true,
+    "kdl": true,
+    "kotlin": true,
+    "log": true,
+    "lua": true,
+    "make": true,
+    "meson": true,
+    "neocmake": true,
+    "nix": true,
+    "oxc": true,
+    "php": true,
+    "pioasm": true,
+    "qml": true,
+    "scheme": true,
+    "sql": true,
+    "stylelint": true,
+    "tera": true,
+    "toml": true,
+    "typst": true,
+    "wakatime": true,
+    "xml": true,
+  },
+  "auto_signature_help": true,
+  "autosave": {
+    "after_delay": {
+      "milliseconds": 1000,
+    },
+  },
+  "buffer_font_family": "JetBrainsMono Nerd Font Mono",
+  "buffer_font_size": 15,
+  "cli_default_open_behavior": "new_window",
+  "colorize_brackets": true,
+  "completion_menu_scrollbar": "always",
+  "cursor_animation": {
+    "enabled": true,
+  },
+  "default_open_behavior": "new_window",
+  "diagnostics": {
+    "inline": {
+      "enabled": true,
+    },
+  },
+  "diff_view_style": "split",
+  "disable_ai": true,
+  "focus_follows_mouse": {
+    "debounce_ms": 50,
+    "enabled": true,
+  },
+  "format_on_save": "modifications_if_available",
+  "git_panel": {
+    "tree_view": true,
+  },
+  "icon_theme": "Catppuccin Mocha",
+  "indent_guides": {
+    "active_line_width": 2,
+    "background_coloring": "disabled",
+    "coloring": "indent_aware",
+  },
+  "inlay_hints": {
+    "enabled": true,
+    "show_background": true,
+  },
+  "languages": {
+    "C": {
+      "tab_size": 2,
+    },
+    "C++": {
+      "tab_size": 2,
+    },
+    "HTML": {
+      "language_servers": ["!ltex", "..."],
+    },
+    "Plain Text": {
+      "language_servers": ["!ltex", "..."],
+    },
+    "Shell Script": {
+      "formatter": {
+        "external": {
+          "arguments": ["--filename", "{buffer_path}", "--indent", "4"],
+          "command": "shfmt",
+        },
+      },
+      "tab_size": 4,
+    },
+    "Typst": {
+      "soft_wrap": "editor_width",
+    },
+  },
+  "lsp": {
+    "cargo-tom": {
+      "initialization_options": {
+        "sort_format": "true",
+      },
+    },
+    "rust-analyzer": {
+      "initialization_options": {
+        "check": {
+          "command": "clippy",
+        },
+      },
+    },
+    "tinymist": {
+      "binary": {
+        "path": "/usr/bin/tinymist",
+      },
+      "initialization_options": {
+        "preview": {
+          "background": {
+            "args": [
+              "--data-plane-host=127.0.0.1:23635",
+              "--invert-colors=never",
+            ],
+            "enabled": true,
+          },
+        },
+      },
+      "settings": {
+        "exportpdf": "onsave",
+        "formattermode": "typstyle",
+        "formatterprosewrap": true,
+        "lint": {
+          "enabled": true,
+          "when": "onType",
+        },
+        "outputpath": "$root/$name",
+      },
+    },
+    "vtsls": {
+      "enable_lsp_tasks": true,
+      "settings": {
+        "javascript": {
+          "updateImportsOnFileMove": {
+            "enabled": "always",
+          },
+        },
+        "typescript": {
+          "updateImportsOnFileMove": {
+            "enabled": "always",
+          },
+        },
+      },
+    },
+  },
+  "minimap": {
+    "show": "never",
+  },
+  "node": {
+    "ignore_system_version": true,
+  },
+  "outline_panel": {
+    "dock": "right",
+  },
+  "project_panel": {
+    "dock": "right",
+    "hide_root": true,
+  },
+  "redact_private_values": true,
+  "relative_line_numbers": "enabled",
+  "restore_on_startup": "launchpad",
+  "scrollbar": {
+    "show": "always",
+  },
+  "search": {
+    "center_on_match": true,
+  },
+  "semantic_tokens": "combined",
+  "show_edit_predictions": true,
+  "show_signature_help_after_edits": true,
+  "sticky_scroll": {
+    "enabled": true,
+  },
+  "tabs": {
+    "file_icons": true,
+    "git_status": true,
+    "show_diagnostics": "all",
+  },
+  "telemetry": {
+    "diagnostics": false,
+    "metrics": false,
+  },
+  "terminal": {
+    "env": {
+      "EDITOR": "zeditor --wait",
+      "GIT_EDITOR": "zeditor --wait",
+      "VISUAL": "zeditor --wait",
+    },
+  },
+  "theme": {
+    "dark": "Catppuccin Mocha",
+    "light": "One Light",
+    "mode": "system",
+  },
+  "toolbar": {
+    "code_actions": true,
+  },
+  "ui_font_size": 16,
+  "use_smartcase_search": true,
+  "vim": {
+    "toggle_relative_line_numbers": true,
+  },
+  "vim_mode": true,
+  "which_key": {
+    "delay_ms": 500,
+    "enabled": true,
+  },
+  "window_decorations": "server",
+}
